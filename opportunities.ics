@@ -1,0 +1,185 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Art Opportunities Worldwide//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Art Opportunities Worldwide
+X-WR-TIMEZONE:Africa/Lagos
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:villakaro-peer-mentoring-2027@art-opportunities-worldwide
+DTSTAMP:20261211T090000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:DEADLINE - Villa Karo Peer Mentoring Residency
+DESCRIPTION:Official call states one West African artist will be selected for an 8-week autumn 2027 residency in Benin. Includes free residency and EUR 1\,200 travel grant. Application requires workplan\, CV/portfolio and motivation letter. Nigeria is within West Africa. Verify full call before submission. Source: https://apply.villakaro.org/api/call-documents/pm-sv
+URL:https://apply.villakaro.org/api/call-documents/pm-sv
+CATEGORIES:Residency,Africa
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Villa Karo deadline in one week
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Villa Karo deadline tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:casa-degli-artisti-iris-2027@art-opportunities-worldwide
+DTSTAMP:20261211T090000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:DEADLINE - Casa degli Artisti IRIS 2027
+DESCRIPTION:Ten research-led residencies in Milan exploring connection and relationships. Applications close 31 December 2026. Public call is open; check full application rules and support for international applicants from Nigeria before committing. Source: https://www.casadegliartisti.org/open-call/iris-pratiche-della-relazione/
+URL:https://www.casadegliartisti.org/open-call/iris-pratiche-della-relazione/
+CATEGORIES:Residency,Europe
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Casa degli Artisti IRIS deadline in one week
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Casa degli Artisti IRIS deadline tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oxford-dphil-fine-art-2027@art-opportunities-worldwide
+DTSTAMP:20261211T090000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:DEADLINE - Oxford DPhil Fine Art Practice-led
+DESCRIPTION:Final application deadline for 2027-28 entry is 12 noon UK time. Practice-led doctoral research in contemporary art. International applicants may apply for admission; funding is separate and has separate eligibility. Check current course and funding details. Source: https://www.ox.ac.uk/admissions/graduate/courses/dphil-fine-art-practice-led
+URL:https://www.ox.ac.uk/admissions/graduate/courses/dphil-fine-art-practice-led
+CATEGORIES:PhD,UK
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Oxford DPhil deadline in one week
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Oxford DPhil deadline tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rca-creative-caring-dla-2027@art-opportunities-worldwide
+DTSTAMP:20261211T090000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:DEADLINE - RCA Creative and Caring Communities DLA
+DESCRIPTION:Cohort 2 for September 2027 entry closes 8 January 2027 at 12 noon UK time. AHRC doctoral funding for interdisciplinary design and humanities research. Check international fee coverage and eligibility in the full call. Source: https://www.rca.ac.uk/study/apply-to-study/funding-your-studies/funding-for-mphil-and-phd-students/creative-caring-doctoral-landscape-award/
+URL:https://www.rca.ac.uk/study/apply-to-study/funding-your-studies/funding-for-mphil-and-phd-students/creative-caring-doctoral-landscape-award/
+CATEGORIES:PhD,Scholarship,UK
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:RCA DLA deadline in one week
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:RCA DLA deadline tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:adapt-ahrc-cohort2-2027@art-opportunities-worldwide
+DTSTAMP:20261211T090000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:DEADLINE - AD[A]PT AHRC Doctoral Programme
+DESCRIPTION:Cohort 2 applications close 13 January 2027 at 5 pm. Six studentships for October 2027 start. Interdisciplinary programme spanning architecture\, design\, sustainability and cultural research. Check project fit and international eligibility in the full call. Source: https://www.adapt-phd.ac.uk/apply-here
+URL:https://www.adapt-phd.ac.uk/apply-here
+CATEGORIES:PhD,Scholarship,UK
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:ADAPT doctoral deadline in one week
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:ADAPT doctoral deadline tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reading-ahrc-dla-2027@art-opportunities-worldwide
+DTSTAMP:20261211T090000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:DEADLINE - University of Reading AHRC Doctoral Landscape Award
+DESCRIPTION:Apply for an eligible PhD programme by 15 January 2027 and submit the expression of interest. International applicants are welcome but must fund the difference between Home and International fees; stipend cannot be used for this. Art is an eligible department. Source: https://www.reading.ac.uk/doctoral-researcher-college/funding/phd-studentships/ahrc-doctoral-landscape-awards
+URL:https://www.reading.ac.uk/doctoral-researcher-college/funding/phd-studentships/ahrc-doctoral-landscape-awards
+CATEGORIES:PhD,Scholarship,UK
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Reading AHRC deadline in one week
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Reading AHRC deadline tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:reading-international-phd-2027@art-opportunities-worldwide
+DTSTAMP:20261211T090000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:DEADLINE - Reading International PhD Studentships
+DESCRIPTION:Separate international studentship scheme. Apply for a PhD place and submit the studentship application by 15 January 2027. Check eligible programme list and award conditions. Source: https://www.reading.ac.uk/doctoral-researcher-college/funding/phd-studentships/international-phd-studentships
+URL:https://www.reading.ac.uk/doctoral-researcher-college/funding/phd-studentships/international-phd-studentships
+CATEGORIES:PhD,Scholarship,UK
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Reading International PhD deadline in one week
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Reading International PhD deadline tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:oxford-brookes-ahrc-2027@art-opportunities-worldwide
+DTSTAMP:20261211T090000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:DEADLINE - Oxford Brookes AHRC Landscape Award
+DESCRIPTION:Three doctoral studentships for September 2027. One is allocated to an International candidate and another to an applicant with a Global Majority background. Applications close 1 February 2027 at 5 pm GMT. Check full eligibility and fee coverage. Source: https://sites.google.com/brookes.ac.uk/obuahrclandscapeaward/how-to-apply-for-a-studentship
+URL:https://sites.google.com/brookes.ac.uk/obuahrclandscapeaward/how-to-apply-for-a-studentship
+CATEGORIES:PhD,Scholarship,UK
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Oxford Brookes AHRC deadline in one week
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Oxford Brookes AHRC deadline tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rijksakademie-call-review-2027@art-opportunities-worldwide
+DTSTAMP:20261211T090000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:REVIEW - Rijksakademie next residency call
+DESCRIPTION:Reminder to check the official portal for the next residency application window. This is a research reminder, NOT a confirmed deadline. Confirm intake year and dates before planning an application. Source: https://rijksakademie.nl/en/residency-apply/apply
+URL:https://rijksakademie.nl/en/residency-apply/apply
+CATEGORIES:Residency,Europe,Research
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Review Rijksakademie application call tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
