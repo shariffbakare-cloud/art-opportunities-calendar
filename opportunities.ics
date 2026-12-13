@@ -182,4 +182,84 @@ ACTION:DISPLAY
 DESCRIPTION:Review Rijksakademie application call tomorrow
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:mamidakis-art-prize-2027@art-opportunities-worldwide
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:DEADLINE - G. & A. Mamidakis Foundation Art Prize 2027
+DESCRIPTION:International open call for a new large-scale site-specific outdoor sculptural installation in Crete. Award €15\,000 plus production\, construction\, installation and transport support; artist travel\, accommodation and meals are covered. Sculpture\, installation\, mixed media and natural-material practices eligible. Check the official guidelines for full requirements. Source: https://www.gnamamidakisfoundation.org/
+URL:https://www.gnamamidakisfoundation.org/
+CATEGORIES:Award,Sculpture,Europe
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Mamidakis Art Prize deadline in one week
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Mamidakis Art Prize deadline tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plus234-art-fair-2027@art-opportunities-worldwide
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:DEADLINE - +234 Art Fair 2027 Sculpture Pavilion
+DESCRIPTION:Open call for Nigerian artists. The 2027 fair includes a dedicated sculpture pavilion; applications close 31 December 2026. Confirm the specific pavilion requirements and submission details before applying. Source: https://onafunds.com/grants/plus-234-art-fair-2027-open-calls
+URL:https://onafunds.com/grants/plus-234-art-fair-2027-open-calls
+CATEGORIES:Exhibition,Sculpture,Nigeria
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:+234 Art Fair deadline in one week
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:+234 Art Fair deadline tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:first-plinth-public-art-award-2027@art-opportunities-worldwide
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:DEADLINE - First Plinth Public Art Award 2027
+DESCRIPTION:Royal Society of Sculptors public art award. Up to five shortlisted artists receive £1\,000 to develop a maquette; winner receives a £20\,000 public sculpture commission. Open to all; submission fee applies. Review full entry conditions and public-art experience requirements. Source: https://sculptors.org.uk/awards/first-plinth-public-art-award
+URL:https://sculptors.org.uk/awards/first-plinth-public-art-award
+CATEGORIES:Award,PublicArt,UK
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:First Plinth deadline in one week
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:First Plinth deadline tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:artmiabo-international-art-festival-2027@art-opportunities-worldwide
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:DEADLINE - Artmiabo International Art Festival 2027
+DESCRIPTION:Open call for artists in Africa and worldwide. Theme: The World Within. Sculpture\, interdisciplinary and other visual art practices welcome. Applications are free; participation fees may apply after selection. Selected works exhibit in Lagos 29 April–1 May 2027. Source: https://www.artmiabo.com/p/amiaf-2027-open-call-applications.html
+URL:https://www.artmiabo.com/p/amiaf-2027-open-call-applications.html
+CATEGORIES:Festival,Exhibition,Nigeria
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Artmiabo festival deadline in one week
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Artmiabo festival deadline tomorrow
+END:VALARM
+END:VEVENT
 END:VCALENDAR
